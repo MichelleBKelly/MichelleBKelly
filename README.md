@@ -1,6 +1,6 @@
 Glad you could make it — I'm Michelle Kelly.
 
-Check out my projects below, I'm currently building a software connecting volunteers with schools in Thailand to help students build confidence through conversational English.
+Check out my projects below, I'm currently building a [Varlin](https://varlin.dev/). Turn repetitive AI agent workflows into deterministic code. Keep the LLM for edge cases.
 <!--
 **MichelleBKelly/MichelleBKelly** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
